@@ -1,10 +1,8 @@
 # java-project-gitflow-fabio
 
-Aplicación Java de consola para practicar el flujo Gitflow.
+Aplicación Java de consola para practicar Git Flow.
 
-## Compilación y ejecución
+## Versión 1.0.0
 
-```bash
-javac Main.java Saludo.java Despedida.java
-java Main
-```
+Compilar: `javac Main.java Saludo.java Despedida.java`
+Ejecutar: `java Main`
